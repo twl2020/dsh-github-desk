@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "GitHub 工作台",
+    "description": "从左侧栏管理个人仓库、Issue、拉取请求和 Actions，或直接打开本地 Git 仓库，查看差异、提交与同步。仅打开可信目录；Git 使用系统认证，GitHub.com 管理使用单独授权。"
+  }
+}

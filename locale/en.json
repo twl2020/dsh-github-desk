@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "GitHub Desk",
+    "description": "Manage personal repositories, issues, pull requests and Actions from the sidebar, or open a local Git repository to review changes, commit and sync. Open only trusted directories. Git uses system authentication separately from GitHub.com."
+  }
+}

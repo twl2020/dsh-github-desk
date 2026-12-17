@@ -1,0 +1,3 @@
+- insert:
+    - id: github-desk
+      name: '@local/dsh-github-desk'
